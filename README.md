@@ -72,10 +72,10 @@ mrna-vip/
 └── README.md
 ```
 
-Quickstart & Reproduction
-1. Clone & Set Up Environment
+## Quickstart & Reproduction
+# 1. Clone & Set Up Environment
 ```
-git clone [https://github.com/akkii01/mrna-vip.git](https://github.com/akkii01/mrna-vip.git)
+git clone https://github.com/akkii01/mrna-vip.git
 cd mrna-vip
 python -m venv venv
 .\venv\Scripts\Activate
@@ -83,7 +83,7 @@ pip install -r requirements.txt
 ```
 (On macOS/Linux, activate using source venv/bin/activate.)
 
-2. Optional API Key Configuration
+# 2. Optional API Key Configuration
 Create a .env file in the project root if you want to use a live LLM API for Module 4 (if omitted, the pipeline runs automatically in deterministic grounded fallback mode):
 
 ```
@@ -91,7 +91,7 @@ GEMINI_API_KEY=your_key_here
 # or OPENAI_API_KEY=your_key_here
 ```
 
-3. Run the Full Pipeline (Modules 1 → 5)
+# 3. Run the Full Pipeline (Modules 1 → 5)
 ```
 python src/data_pipeline.py
 python src/risk_model.py
@@ -103,7 +103,7 @@ python src/dashboard.py
 python src/build_portfolio_report.py
 ```
 
-4. Run Automated Tests
+# 4. Run Automated Tests
 ```
 pytest tests/test_pipeline.py -v
 ```
