@@ -1,0 +1,66 @@
+{
+  "cleaning_audit": {
+    "rows": 500,
+    "columns": [
+      "Patient_ID",
+      "Age",
+      "Biomarker_Level",
+      "Pre_Existing_Conditions",
+      "Vaccine_Dose_mcg",
+      "Prior_Reaction_History",
+      "Reaction_Score"
+    ],
+    "missing_before": {
+      "Patient_ID": 0,
+      "Age": 0,
+      "Biomarker_Level": 20,
+      "Pre_Existing_Conditions": 0,
+      "Vaccine_Dose_mcg": 0,
+      "Prior_Reaction_History": 17,
+      "Reaction_Score": 0
+    },
+    "biomarker_median_used": 4.82,
+    "prior_reaction_mode_used": "None",
+    "missing_after": 0,
+    "target_distribution": {
+      "0": 255,
+      "1": 245
+    }
+  },
+  "models": {
+    "logistic_regression": {
+      "f1_score": 0.7021,
+      "precision": 0.7333,
+      "recall": 0.6735,
+      "roc_auc": 0.7671,
+      "confusion_matrix": [
+        [
+          39,
+          12
+        ],
+        [
+          16,
+          33
+        ]
+      ]
+    },
+    "random_forest": {
+      "f1_score": 0.6667,
+      "precision": 0.6809,
+      "recall": 0.6531,
+      "roc_auc": 0.7499,
+      "confusion_matrix": [
+        [
+          36,
+          15
+        ],
+        [
+          17,
+          32
+        ]
+      ]
+    }
+  },
+  "selected_model": "logistic_regression",
+  "selected_test_f1": 0.7021
+}
